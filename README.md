@@ -1,2 +1,9 @@
-# Cavilha-App
-A Cavilha é um software idealizado por e para marceneiros que estão começando ou já atuam no segmento. Com funcionalidades pensadas para fazer o projeto sair do papel e ir direto para o digital, sendo possível montar e visualizar o móvel em tempo real, inclusive no ambiente, através do recurso de realidade aumentada.
+# Cavilha · site de teste
+
+Versão de teste do site da Cavilha, publicada só para ver como ele fica em celular, tablet e PC.
+
+- Não é a versão oficial: o nome e o domínio ainda serão definidos.
+- O formulário de teste grátis não envia nada: os dados ficam só no navegador de quem preenche.
+- O `robots.txt` pede para buscadores não indexarem esta versão.
+
+Este repositório tem apenas o site pronto (arquivos gerados). O código-fonte fica guardado à parte.
